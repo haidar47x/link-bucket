@@ -1,11 +1,9 @@
 {
   "dependencies": {},
-  "description": "A Vite project for building Chrome extensions",
+  "description": "Quickly copy hovered link with hotkey to bucket.",
   "devDependencies": {
     "@crxjs/vite-plugin": "^2.0.0-beta.22",
     "@iconify-json/mdi": "^1.1.64",
-    "@tailwindcss/forms": "^0.5.7",
-    "@tailwindcss/typography": "^0.5.10",
     "@types/eslint": "^8.56.2",
     "@types/eslint-config-prettier": "^6.11.3",
     "@types/node": "^20.11.0",
@@ -13,7 +11,6 @@
     "@typescript-eslint/parser": "^6.18.1",
     "autoprefixer": "^10.4.16",
     "chrome-types": "^0.1.249",
-    "daisyui": "^4.6.0",
     "eslint": "^8.56.0",
     "eslint-config-prettier": "^9.1.0",
     "postcss": "^8.4.33",
@@ -26,8 +23,8 @@
     "unplugin-icons": "^0.18.2",
     "vite": "^5.0.11"
   },
-  "displayName": "Vite Chrome Extension Boilerplate",
-  "name": "vite-chrome-extension",
+  "displayName": "Link Bucket",
+  "name": "link-bucket",
   "overrides": {
     "@crxjs/vite-plugin": "$@crxjs/vite-plugin"
   },
@@ -45,7 +42,7 @@
   "private": true,
   "repository": {
     "type": "git",
-    "url": "https://github.com/mubaidr/vite-chrome-extension"
+    "url": "https://github.com/haidar47x/link-bucket"
   },
   "scripts": {
     "build": "vite build",
